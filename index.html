@@ -219,7 +219,7 @@
 
     const useFastCdn = location.hostname.endsWith("github.io");
     const sources = useFastCdn
-      ? ["https://gcore.jsdelivr.net/gh/Streavzf/dawn-of-elioria-web@b70851427b/Build/", "Build/"]
+      ? ["https://gcore.jsdelivr.net/gh/Streavzf/dawn-of-elioria-web@main/Build/", "Build/"]
       : ["Build/"];
     let sourceIdx = 0;
 
@@ -237,12 +237,12 @@
 
     function bootFrom(build) {
       const script = document.createElement("script");
-      script.src = build + "14b7690e9975c13ef5f9825e3a3e6290.loader.js";
+      script.src = build + "46e2580835c6a7e21cd3f631b330f14b.loader.js";
       script.onerror = failed;
       script.onload = () => createUnityInstance(canvas, {
-        dataUrl: build + "44155e01a54c9df04ec72f53ebf5594f.data.unityweb",
+        dataUrl: build + "4914fe4831e67bb2a44a3536e6ba14e0.data.unityweb",
         frameworkUrl: build + "b525facecf8d7766c1b70bd1225d8ba1.framework.js.unityweb",
-        codeUrl: build + "21be314761cdd8da7590084aa7630638.wasm.unityweb",
+        codeUrl: build + "7e6196ad23472429fc015ddf5a57685a.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "Elioria",
         productName: "Dawn of Elioria",
